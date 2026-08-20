@@ -1,0 +1,59 @@
+# ===================================================================
+# QuizMaster Root .gitignore
+# ===================================================================
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+application-local.properties
+application-secret.properties
+*.pem
+*.key
+*.p12
+
+# Java & Maven Build Output
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/wrapper/maven-wrapper.jar
+
+# Frontend Node & Build Output
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Database & Runtime Binary Data
+mysql_data/
+*.sqlite
+*.db
+
+# IDE & Editor Files
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary Files
+logs/
+*.log
+scratch/
